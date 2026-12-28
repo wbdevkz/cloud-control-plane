@@ -1,5 +1,7 @@
 # Cloud control plane
 
+[Java 17–21 implementation](java/) · [Compare two recorded runs](https://wbdevkz.github.io/java-backend-lab/#CloudQuota)
+
 A runnable Python design exercise built with Codex. Create a private network, reserve a virtual machine, and observe asynchronous provisioning. The provider is simulated locally. No credentials, real infrastructure or billable resources are involved.
 
 ## Try it locally
